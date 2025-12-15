@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melanie Martinez: El lenguaje de la crítica social</title>
+    <link rel="icon" type="image/png" href="./home.png">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<a href="#conteudo-principal" class="skip-link">
+    Saltar al contenido
+</a>
+
+    <nav class="navbar-top">
+        <ul class="nav-links">
+            <li class="home-icon active">
+                <a href="index_es.html">Inicio</a>
+            </li>
+            <li><a href="crybaby_es.html">Cry Baby</a></li>
+            <li><a href="k12_es.html">K-12</a></li>
+            <li><a href="portals_es.html">Portals</a></li>
+        </ul>
+
+        <ul class="lang-selector">
+            <li><a href="index.html">PT</a></li>
+            <li class="active"><a href="index_es.html">ES</a></li>
+            <li><a href="index_fr.html">FR</a></li>
+            <li><a href="index_en.html">EN</a></li>
+
+            <li id="dark-mode-toggle">
+            <a>🌙 Modo Oscuro</a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <div id="header-area">
+        <header id="banner">
+            <img src="./banner.png" alt="Melanie Martinez con estética surrealista y pastel">
+        </header>
+    </div>
+
+    <div id="main-title-box">
+        <h1>Melanie Martinez: El lenguaje de la crítica social</h1>
+    </div>
+
+    <div class="main-layout">
+
+        <aside class="sidebar-menu">
+            <h3>Análisis de Álbumes</h3>
+
+            <ul class="sub-nav-links">
+                <li>
+                    <a href="crybaby_es.html">
+                        Cry Baby
+                        <div class="album-link-image">
+                            <img src="./crybaby.jpeg" alt="Portada del álbum Cry Baby de Melanie Martinez">
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="k12_es.html">
+                        K-12
+                        <div class="album-link-image">
+                            <img src="./k12.png" alt="Portada del álbum K-12 de Melanie Martinez">
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="portals_es.html">
+                        Portals
+                        <div class="album-link-image">
+                            <img src="./portals.png" alt="Portada del álbum Portals de Melanie Martinez">
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        
+        <main id="conteudo-principal" class="content-area">
+
+            <h1>Inicio</h1>
+
+            <h2>¿Quién es Melanie Martinez?</h2>
+            <p>Melanie Adele Martinez nació el 28 de abril de 1995 en Astoria, Queens, Nueva York, y creció en Baldwin, Long Island. Desde pequeña mostró un fuerte interés por la música, la fotografía y las artes visuales, desarrollando una estética marcada por el contraste entre inocencia, surrealismo y temas inquietantes. En 2012 llamó la atención del público tras participar en The Voice, donde presentó reinterpretaciones más oscuras de canciones populares, construyendo una base de seguidores fieles incluso después de su eliminación.</p>
+            <p>Su álbum debut, <em>Cry Baby</em> (2015), introdujo a la protagonista del mismo nombre y estableció un universo conceptual propio, mezclando crítica social con elementos narrativos y visuales. En 2019 lanzó <em>K–12</em> junto con una película escrita y dirigida por ella misma, expandiendo su enfoque multimedia y reforzando su identidad como artista integral. En 2023, Melanie entró en una nueva fase con <em>Portals</em>, explorando temas existenciales centrados en el renacimiento, la transformación y la mitología. Al combinar música, cine y narrativa, Melanie se ha consolidado como una de las artistas más conceptuales e innovadoras del pop alternativo.</p>
+
+            <h2>¿Qué analizamos?</h2>
+            <p>En este proyecto analizamos cómo Melanie Martinez utiliza el lenguaje — especialmente metáforas, símbolos y estrategias discursivas — para construir crítica social a lo largo de los álbumes <em>Cry Baby</em>, <em>K–12</em> y <em>Portals</em>. Investigamos cómo transforma elementos cotidianos, como la infancia, la escuela y el ciclo de la vida, en estructuras metafóricas que representan conflictos emocionales, sociales e identitarios. Nuestro enfoque se centra en comprender cómo estos recursos lingüísticos generan significados que van más allá de la narrativa musical, funcionando como herramientas de reflexión, denuncia y cuestionamiento de normas sociales.</p>
+            <p>También examinamos cómo sus estéticas infantil, escolar y mitopoyética contrastan con temas complejos, creando tensiones que exponen violencia simbólica, abuso de poder, presión estética, control institucional, vulnerabilidad emocional y procesos de transformación subjetiva. Este contraste entre forma lúdica y contenido crítico funciona como una estrategia lingüística que intensifica el impacto de sus mensajes, revelando cómo estructuras sociales opresivas se ocultan detrás de apariencias de normalidad e inocencia.</p>
+            <p>Así, este estudio explora cómo el lenguaje musical de Melanie Martinez opera como un instrumento de crítica social. Observamos cómo metáforas estructurales, vocabulario intencional y elecciones estéticas producen discursos capaces de exponer contradicciones sociales, cuestionar normas y ampliar la comprensión de la experiencia subjetiva. A través del lenguaje, la artista convierte sus obras en espacios de reflexión sobre el poder, la identidad, el cuerpo y la transformación.</p>
+
+        </main>
+
+    </div>
+
+    <footer>
+        2025.2 © MTAM.
+    </footer>
+
+<script>
+    const toggleButton = document.getElementById('dark-mode-toggle');
+    const body = document.body;
+    function updateButtonText() {
+        const link = toggleButton.querySelector('a'); // Acessa a tag <a> dentro do <li>
+        if (body.classList.contains('dark-mode')) {
+            link.innerHTML = '☀️ Modo Claro';
+        } else {
+            link.innerHTML = '🌙 Modo Oscuro';
+        }
+    }
+    toggleButton.addEventListener('click', function() {
+        body.classList.toggle('dark-mode');
+        updateButtonText(); 
+        if (body.classList.contains('dark-mode')) {
+            localStorage.setItem('darkMode', 'enabled');
+        } else {
+            localStorage.setItem('darkMode', 'disabled');
+        }
+    });
+    if (localStorage.getItem('darkMode') === 'enabled') {
+        body.classList.add('dark-mode');
+    }
+    updateButtonText(); 
+</script>
+
+</body>
+</html>

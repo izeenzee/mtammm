@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Melanie Martinez: The Language of Social Critique</title>
+    <link rel="icon" type="image/png" href="./home.png">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<a href="#conteudo-principal" class="skip-link">
+    Skip to content
+</a>
+
+    <nav class="navbar-top">
+        <ul class="nav-links">
+            <li class="home-icon"><a href="index_en.html">Home</a></li>
+            <li class="active"><a href="crybaby_en.html">Cry Baby</a></li>
+            <li><a href="k12_en.html">K-12</a></li>
+            <li><a href="portals_en.html">Portals</a></li>
+        </ul>
+        <ul class="lang-selector">
+            <li><a href="crybaby.html">PT</a></li>
+            <li><a href="crybaby_es.html">ES</a></li>
+            <li><a href="crybaby_fr.html">FR</a></li>
+            <li class="active"><a href="crybaby_en.html">EN</a></li>
+
+            <li id="dark-mode-toggle">
+            <a>🌙 Dark Mode</a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <div id="header-area">
+        <header id="banner">
+            <img src="./banner.png" alt="Melanie Martinez with surreal and pastel aesthetics">
+        </header>
+    </div>
+
+    <div id="main-title-box">
+        <h1>Melanie Martinez: The Language of Social Critique</h1>
+    </div>
+
+    <div class="main-layout">
+
+        <aside class="sidebar-menu">
+            <h3>Album Analysis</h3>
+            <ul class="sub-nav-links">
+                <li class="active">
+                    <a href="crybaby_en.html">
+                        Cry Baby
+                        <div class="album-link-image">
+                            <img src="./crybaby.jpeg" alt="Cry Baby album cover by Melanie Martinez">
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="k12_en.html">
+                        K-12
+                        <div class="album-link-image">
+                            <img src="./k12.png" alt="K-12 album cover by Melanie Martinez">
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="portals_en.html">
+                        Portals
+                        <div class="album-link-image">
+                            <img src="./portals.png" alt="Portals album cover by Melanie Martinez">
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+       <main id="conteudo-principal" class="content-area">
+
+            <h1>Cry Baby (2015)</h1>
+            <p>The album Cry Baby by Melanie Martinez constructs a narrative universe that uses childhood as a symbolic lens to examine trauma, social tensions, and power dynamics present in adult life. The aesthetic choice—childlike vocabulary, playful sound, and imagery of toys, parties, and school objects—acts as a linguistic strategy that creates contrast: while the surface appears innocent, the content reveals deep issues such as abuse, emotional neglect, beauty standards, violence, and manipulation. This duality is the core of the album’s social critique, producing a narrative that exposes what is often silenced within family and institutional contexts.</p>
+            <p>From a linguistic perspective, Melanie extensively employs conceptual metaphors that blend the childlike universe with emotions and psychological conflicts. The lyrical persona describes herself as “Cry Baby,” not only in the literal sense of a child who cries, but as a metaphor for vulnerability, heightened sensitivity, and resistance to normative behaviors that demand emotional coldness. Common objects—dolls, toys, sweets, parties—become symbols representing oppression, social expectations, and distorted affections. Thus, figurative language serves not only the album’s aesthetic but also its critical purpose.</p>
+            <p>The narrative aspect also plays a fundamental role. By constructing the character Cry Baby, Melanie creates an intermediate space between reality and fiction, allowing her to address sensitive themes without relying on direct literalness. This strategy broadens the symbolic reach of the songs: Cry Baby’s individual experience becomes a collective metaphor for the lives of many who face social pressures, inequalities, and violence. Social critique therefore emerges through both content and form—the choice of vocabulary, the childlike symbolism, and the creation of a “world” where innocence is constantly corrupted.</p>
+            <p>Finally, the coherence between sound and theme reinforces the album’s critical impact. The contrast between sweet melodies and dark lyrics produces a sense of estrangement that invites listeners to question appearances and recognize how serious problems can be masked by seemingly harmless narratives. Cry Baby operates as a multimodal work: it combines narrative, visual aesthetics, figurative language, and social critique to expose oppressive structures that exist both in domestic and social spaces.</p>
+            <h2>Mrs. Potato Head</h2>
+            <p>“Mrs. Potato Head” uses the classic toy as a metaphor to criticize the beauty culture that fragments the female body and treats it as something replaceable. Figurative language transforms interchangeable eyes, mouths, and noses into symbols of societal pressure for cosmetic procedures and insecurities shaped by media and abusive relationships. By presenting the body as a detachable object, the song reveals how beauty standards distort identity, reinforcing that the pursuit of perfection is a mechanism of control that dehumanizes and imprisons.</p>
+
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/wkri1NUq9ro?si=izA4Kekp9DMMKhxC" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+            </div>
+
+        </main>
+
+    </div>
+
+    <footer>2025.2 © MTAM.</footer>
+
+    <script>
+    const toggleButton = document.getElementById('dark-mode-toggle');
+    const body = document.body;
+    function updateButtonText() {
+        const link = toggleButton.querySelector('a'); // Acessa a tag <a> dentro do <li>
+        if (body.classList.contains('dark-mode')) {
+            link.innerHTML = '☀️ Clear Mode';
+        } else {
+            link.innerHTML = '🌙 Dark Mode';
+        }
+    }
+    toggleButton.addEventListener('click', function() {
+        body.classList.toggle('dark-mode');
+        updateButtonText(); 
+        if (body.classList.contains('dark-mode')) {
+            localStorage.setItem('darkMode', 'enabled');
+        } else {
+            localStorage.setItem('darkMode', 'disabled');
+        }
+    });
+    if (localStorage.getItem('darkMode') === 'enabled') {
+        body.classList.add('dark-mode');
+    }
+    updateButtonText(); 
+</script>    
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melanie Martinez: The Language of Social Critique</title>
+    <link rel="icon" type="image/png" href="./home.png">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<a href="#conteudo-principal" class="skip-link">
+    Skip to content
+</a>
+
+    <nav class="navbar-top">
+        <ul class="nav-links">
+            <li class="home-icon active">
+                <a href="index_en.html">Home</a>
+            </li>
+            <li><a href="crybaby_en.html">Cry Baby</a></li>
+            <li><a href="k12_en.html">K-12</a></li>
+            <li><a href="portals_en.html">Portals</a></li>
+        </ul>
+
+        <ul class="lang-selector">
+            <li><a href="index.html">PT</a></li>
+            <li><a href="index_es.html">ES</a></li>
+            <li><a href="index_fr.html">FR</a></li>
+            <li class="active"><a href="index_en.html">EN</a></li>
+
+            <li id="dark-mode-toggle">
+            <a>🌙 Dark Mode</a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <div id="header-area">
+        <header id="banner">
+            <img src="./banner.png" alt="Melanie Martinez with surreal pastel aesthetic">
+        </header>
+    </div>
+
+    <div id="main-title-box">
+        <h1>Melanie Martinez: The Language of Social Critique</h1>
+    </div>
+
+    <div class="main-layout">
+
+        <aside class="sidebar-menu">
+            <h3>Album Analysis</h3>
+
+            <ul class="sub-nav-links">
+                <li>
+                    <a href="crybaby_en.html">
+                        Cry Baby
+                        <div class="album-link-image">
+                            <img src="./crybaby.jpeg" alt="Cry Baby album cover by Melanie Martinez">
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="k12_en.html">
+                        K-12
+                        <div class="album-link-image">
+                            <img src="./k12.png" alt="K-12 album cover by Melanie Martinez">
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="portals_en.html">
+                        Portals
+                        <div class="album-link-image">
+                            <img src="./portals.png" alt="Portals album cover by Melanie Martinez">
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        
+        <main id="conteudo-principal" class="content-area">
+
+            <h1>Home</h1>
+
+            <h2>Who is Melanie Martinez?</h2>
+            <p>Melanie Adele Martinez was born on April 28, 1995, in Astoria, Queens, New York, and grew up in Baldwin, Long Island. From a young age, she showed a strong interest in music, photography, and visual arts, developing an aesthetic marked by contrasts between innocence, surrealism, and unsettling themes. In 2012, she gained public attention after participating in The Voice, where she presented darker reinterpretations of popular songs, building a loyal fanbase even after her elimination.</p>
+            <p>Her debut album, <em>Cry Baby</em> (2015), introduced the title character and established her own conceptual universe, blending social criticism with narrative and visual elements. In 2019, she released <em>K–12</em> alongside a full-length film written and directed by herself, expanding her multimedia approach and reinforcing her identity as a fully integrated artist. In 2023, Melanie entered a new phase with <em>Portals</em>, exploring existential themes centered on rebirth, transformation, and mythology. By combining music, cinema, and storytelling, Melanie has solidified her place as one of the most conceptual and innovative artists in alternative pop.</p>
+            <h2>What do we analyze?</h2>
+            <p>In this project, we analyze how Melanie Martinez uses language — especially metaphors, symbols, and discursive strategies — to build social criticism throughout the albums <em>Cry Baby</em>, <em>K–12</em>, and <em>Portals</em>. We investigate how she transforms everyday elements, such as childhood, school, and the cycle of life, into metaphorical structures that represent emotional, social, and identity-based conflicts. Our focus is on understanding how these linguistic resources create meanings that go beyond musical storytelling, functioning as tools of reflection, denunciation, and questioning of social norms.</p>
+            <p>We also examine how her childlike, school-themed, and mythopoetic aesthetics contrast with complex themes, creating tensions that expose symbolic violence, power abuse, aesthetic pressure, institutional control, emotional vulnerability, and processes of subjective transformation. This contrast between playful form and critical content works as a linguistic strategy that intensifies the impact of her messages, revealing how oppressive social structures hide behind appearances of normality and innocence.</p>
+            <p>Thus, this study explores how Melanie Martinez’s musical language operates as an instrument of social critique. We observe how structural metaphors, intentional vocabulary, and aesthetic choices produce discourses capable of exposing societal contradictions, questioning norms, and expanding the understanding of subjective experience. Through language, the artist turns her works into spaces for reflection on power, identity, the body, and transformation.</p>
+
+        </main>
+
+    </div>
+
+    <footer>
+        2025.2 © MTAM.
+    </footer>
+
+    <script>
+    const toggleButton = document.getElementById('dark-mode-toggle');
+    const body = document.body;
+    function updateButtonText() {
+        const link = toggleButton.querySelector('a'); // Acessa a tag <a> dentro do <li>
+        if (body.classList.contains('dark-mode')) {
+            link.innerHTML = '☀️ Clear Mode';
+        } else {
+            link.innerHTML = '🌙 Dark Mode';
+        }
+    }
+    toggleButton.addEventListener('click', function() {
+        body.classList.toggle('dark-mode');
+        updateButtonText(); 
+        if (body.classList.contains('dark-mode')) {
+            localStorage.setItem('darkMode', 'enabled');
+        } else {
+            localStorage.setItem('darkMode', 'disabled');
+        }
+    });
+    if (localStorage.getItem('darkMode') === 'enabled') {
+        body.classList.add('dark-mode');
+    }
+    updateButtonText(); 
+</script>
+
+</body>
+</html>
